@@ -32,7 +32,7 @@ After downloading, disconnect from the network, double-click `拾页.html`, and 
 
 SHA-256 of `拾页.html`:
 
-`760734477e58bdc9daea7efbf01b3f0ac4a0d417a3160286a1e09fa8082f6875`
+`2b20bee455c98593c09e42cbea66b4e56528933969ba2f499ccbada37f14968e`
 
 ## Credits and licence
 
